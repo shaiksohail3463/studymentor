@@ -164,8 +164,8 @@ Since LifeBridge AI is built entirely with client-side code, it requires zero co
 
 1. **Clone or Download the Project:**
    ```bash
-   git clone https://github.com/shaiksohail3463/studymentor.git
-   cd studymentor
+   git clone https://github.com/shaiksohail3463/lifebridge-ai.git
+   cd lifebridge-ai
    ```
 
 2. **Open in Browser:**
